@@ -1,0 +1,1 @@
+Python script to fetch stock data from REST API (polygon.io) and write into a csv file for analysis
